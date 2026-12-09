@@ -1,0 +1,6 @@
+{
+  "name": "LMS YAHIDA",
+  "description": "Ruang belajar digital MTs Anwarul Hidayah dengan dukungan offline Room dan REST API Supabase.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Outer gold rounded crest -->
+    <path android:pathData="M54,24 L78,34 L78,57 C78,70 67,80 54,84 C41,80 30,70 30,57 L30,34 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:endX="78"
+                android:endY="84"
+                android:startX="30"
+                android:startY="24"
+                android:type="linear">
+                <item
+                    android:color="#FFE9D6A8"
+                    android:offset="0" />
+                <item
+                    android:color="#FFC9A96E"
+                    android:offset="0.55" />
+                <item
+                    android:color="#FFB58F4E"
+                    android:offset="1" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- Bold navy Y monogram cut inside crest -->
+    <path
+        android:fillColor="#FF0E1B2F"
+        android:pathData="M41.5,38 L48.5,38 L54,48.5 L59.5,38 L66.5,38 L57.5,54.5 L57.5,69 L50.5,69 L50.5,54.5 Z" />
+    <!-- Subtle gold top diamond accent -->
+    <path
+        android:fillColor="#FF0E1B2F"
+        android:pathData="M54,28.5 L57,31.5 L54,34.5 L51,31.5 Z" />
+</vector>
